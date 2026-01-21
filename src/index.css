@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --font-bebas: "Bebas Neue", sans-serif;
+  --font-outfit: "Outfit", sans-serif;
+  --font-bungee: "Bungee", cursive;
+  --font-space: "Space Mono", monospace;
+}
+
+@layer base {
+  * {
+    @apply border-white/10 transition-all duration-300;
+  }
+  
+  body {
+    @apply text-zinc-100 font-outfit select-none overflow-x-hidden;
+    touch-action: manipulation;
+  }
+
+  /* Theme Engine */
+  :root {
+    --theme-bg: #09090b;
+    --theme-accent: #10b981;
+    --theme-card: rgba(24, 24, 27, 0.8);
+    --theme-glow: rgba(16, 185, 129, 0.2);
+    --theme-font-score: var(--font-bebas);
+    --theme-font-ui: var(--font-outfit);
+  }
+
+  [data-theme='classic'] {
+    --theme-bg: #022c22;
+    --theme-accent: #10b981;
+    --theme-card: rgba(6, 78, 59, 0.4);
+    --theme-glow: rgba(16, 185, 129, 0.15);
+    --theme-font-score: var(--font-bebas);
+    --theme-font-ui: var(--font-outfit);
+  }
+
+  [data-theme='royal'] {
+    --theme-bg: #1e1b4b;
+    --theme-accent: #fbbf24;
+    --theme-card: rgba(30, 27, 75, 0.6);
+    --theme-glow: rgba(251, 191, 36, 0.15);
+    --theme-font-score: var(--font-bungee);
+    --theme-font-ui: var(--font-outfit);
+  }
+
+  [data-theme='midnight'] {
+    --theme-bg: #000000;
+    --theme-accent: #3b82f6;
+    --theme-card: rgba(23, 23, 23, 0.7);
+    --theme-glow: rgba(59, 130, 246, 0.2);
+    --theme-font-score: var(--font-space);
+    --theme-font-ui: var(--font-space);
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply backdrop-blur-xl border border-white/5 rounded-3xl transition-all duration-500;
+    background-color: var(--theme-card);
+  }
+  
+  .score-display {
+    @apply text-8xl tracking-wider tabular-nums leading-none;
+    font-family: var(--theme-font-score);
+    text-shadow: 0 0 30px var(--theme-glow);
+  }
+
+  .ui-font {
+    font-family: var(--theme-font-ui);
+  }
+
+  .theme-dot {
+    @apply w-6 h-6 rounded-full border-2 border-white/10 cursor-pointer transition-all active:scale-90;
+  }
+  
+  .theme-dot.active {
+    @apply border-white scale-125 shadow-lg;
+  }
+}
+
+.dynamic-bg {
+  background: 
+    radial-gradient(circle at 50% 0%, var(--theme-glow) 0%, transparent 70%),
+    var(--theme-bg);
+  min-height: 100vh;
+  transition: background 0.5s ease-in-out;
+}

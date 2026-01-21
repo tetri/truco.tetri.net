@@ -1,0 +1,47 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none"
+    xmlns="http://www.w3.org/2000/svg">
+    <!-- Background with gradient -->
+    <defs>
+        <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#1e293b;stop-opacity:1" />
+            <stop offset="50%" style="stop-color:#7c3aed;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+        </linearGradient>
+        <linearGradient id="cardGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.9" />
+            <stop offset="100%" style="stop-color:#f8fafc;stop-opacity:0.9" />
+        </linearGradient>
+        <linearGradient id="spadeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#000000;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#374151;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+
+    <!-- Background -->
+    <rect width="512" height="512" rx="128" fill="url(#bgGradient)"/>
+
+    <!-- Card background -->
+    <rect x="96" y="96" width="320" height="320" rx="32" fill="url(#cardGradient)" stroke="#e2e8f0" stroke-width="4"/>
+
+    <!-- Card inner design -->
+    <rect x="136" y="136" width="240" height="240" rx="16" fill="#1e293b" opacity="0.8"/>
+
+    <!-- Spade symbol -->
+    <g transform="translate(256, 256)">
+        <!-- Spade shape -->
+        <path d="M-40,-20 C-40,-40 -20,-60 0,-60 C20,-60 40,-40 40,-20 C40,20 20,40 0,40 C-20,40 -40,20 -40,-20 Z" fill="url(#spadeGradient)"/>
+        <rect x="-4" y="40" width="8" height="20" fill="url(#spadeGradient)"/>
+        <rect x="-8" y="55" width="16" height="8" rx="4" fill="url(#spadeGradient)"/>
+
+        <!-- Highlight -->
+        <ellipse cx="-10" cy="-30" rx="8" ry="12" fill="#ffffff" opacity="0.3"/>
+    </g>
+
+    <!-- Corner symbols -->
+    <text x="170" y="190" text-anchor="middle" fill="#000000" font-family="Arial, sans-serif" font-size="48" font-weight="bold">A</text>
+    <text x="342" y="334" text-anchor="middle" fill="#000000" font-family="Arial, sans-serif" font-size="48" font-weight="bold">♠</text>
+
+    <!-- Decorative elements -->
+    <circle cx="170" cy="190" r="3" fill="#7c3aed"/>
+    <circle cx="342" cy="334" r="3" fill="#7c3aed"/>
+</svg>
