@@ -277,9 +277,14 @@ function App() {
       </main>
 
       {/* Footer */}
-      <footer className="py-6 text-center opacity-30">
-        <span className="text-[10px] text-zinc-400 tracking-widest font-medium uppercase">
-          tetri.net
+      <footer className="py-12 flex flex-col items-center gap-4">
+        <a href="https://tetri.net" className="group flex items-center gap-2 no-underline">
+          <span className="text-xl font-extrabold font-sans tracking-tighter text-white transition-all group-hover:tracking-normal">
+            tetri<span className="text-blue-400">.</span>net
+          </span>
+        </a>
+        <span className="text-[10px] text-zinc-400 tracking-widest font-medium uppercase opacity-30">
+          © 2026 TRUCO
         </span>
       </footer>
 
